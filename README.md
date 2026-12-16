@@ -122,6 +122,7 @@ output span and read only the input span.
 
 Requires CMake 3.20 or newer and a C99 compiler. Tests additionally require C++11.
 Normal builds need neither Node.js nor network access.
+The release tools require Node.js 26.13.0 or later.
 
 ```sh
 cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
